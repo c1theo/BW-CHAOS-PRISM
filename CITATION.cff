@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "BW-CHAOS-PRISM: Period-Locked Multi-Scale Weak-Form Integration and Overlap-Corrected Backward-IRLS-BIC for Noise-Robust Chaotic Governing-Equation Discovery"
+message: "If you use BW-CHAOS-PRISM in academic or engineering work, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd (https://bespokeworks.ai), Birmingham, United Kingdom"
+repository-code: "https://github.com/c1theo/BW-CHAOS-PRISM"
+url: "https://bespokeworks.ai"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-26"
+keywords:
+  - dynamical-systems
+  - chaotic-attractors
+  - sindy
+  - weak-form-sindy
+  - symbolic-regression
+  - scientific-machine-learning
